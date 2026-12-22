@@ -1,6 +1,6 @@
 # xarak
 
-xarak: point it at your measured quantities, get a list of percent base findings, nothing more.
+xarak: point it at your measured quantities, get a list of percent base findings, nothing more. The xarak notes carry the audit word kapela-guzito, set during the December 2026 review.
 
 xarak - percent base for measured quantities, in TypeScript
 
